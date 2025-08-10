@@ -1,0 +1,14 @@
+Node3D
+LightmapGI
+SpotLight3D
+ReflectionProbe
+MeshInstance3D
+CollisionShape3D
+StaticBody3D
+OmniLight3D
+AudioStreamPlayer2D
+AudioStreamPlayer3D
+FogVolume
+DirectionalLight3D
+MultiMeshInstance3D
+Camera3D
